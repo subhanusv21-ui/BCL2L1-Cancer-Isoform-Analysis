@@ -48,7 +48,7 @@ Bcl-2 Family Domain (PF00452)
 • Structural Impact: The deleted 63-aa segment accounts for 27 helical, 13 extended-strand, and 23 coil residues in Bcl-xL. While local secondary structure within BH3 and BH4 remains unchanged, alternative splicing increases overall coil content and alters structural propensity near the residual BH2 splice junction.
 
 Visual Summary
-
+![Secondary Structure Comparison](figures/secondary_structure_comparison.png)
 
 Repository Structure
 
