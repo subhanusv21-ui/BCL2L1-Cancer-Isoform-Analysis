@@ -1,0 +1,4 @@
+target_name,target_accession,target_len,query_name,query_accession,query_len,full_evalue,full_score,full_bias,domain_idx,domain_total,domain_cevalue,domain_ievalue,domain_score,domain_bias,hmm_from,hmm_to,ali_from,ali_to,env_from,env_to,acc,description,kingdom,phylum,species
+Bcl-2,PF00452.25,100,sp|Q07817|B2CL1_HUMAN,-,233,1.5e-33,115.9,0.1,1,1,1.7e-37,2.4e-33,115.2,0.1,1,100,90,188,90,188,0.99,"Apoptosis regulator proteins, Bcl-2 family",,,
+BH4,PF02180.23,26,sp|Q07817|B2CL1_HUMAN,-,233,5.9e-15,55.2,0.5,1,1,7.8e-19,1.1e-14,54.4,0.5,1,26,1,26,1,26,0.98,Bcl-2 homology region 4,,,
+BH4,PF02180.23,26,sp|Q07817-2|B2CL1_HUMAN,-,170,3.9e-15,55.8,0.5,1,1,2.5e-19,6.8e-15,55.0,0.5,1,26,1,26,1,26,0.98,Bcl-2 homology region 4,,,
